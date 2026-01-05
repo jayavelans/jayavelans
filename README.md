@@ -1,4 +1,4 @@
-# Hi, I'm Jayavelan 👋
+# Hi, I'm Jayavelan ✌️
 
 🎓 AI & Data Science Undergraduate (3rd Year)  
 💡 Interested in Machine Learning, Deep Learning, LLMs & AI Research  

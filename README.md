@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Jayavelan 👋
 
-<!--
-**jayavelans/jayavelans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI & Data Science Undergraduate (3rd Year)  
+💡 Interested in Machine Learning, Deep Learning, LLMs & AI Research  
+🧠 Currently learning: Python, ML, DL, PyTorch  
+🎯 Goal: MS in AI/ML & research-oriented roles
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- **Languages:** Python, C, C++
+- **ML/DL:** NumPy, Pandas, Scikit-learn, PyTorch
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, GitHub, Jupyter Notebook, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧩 Focus
+- Machine Learning & Deep Learning fundamentals
+- Problem Solving & Data Structures
+- Building ML projects using real-world datasets
